@@ -323,13 +323,4 @@ I would focus on:
 7. **Dark Mode**: Theme switching capability
 8. **Performance Monitoring**: Real-time performance metrics dashboard
 
-## 📄 License
 
-This project is open source and available under the MIT License.
-
-## 🙏 Acknowledgments
-
-- shadcn/ui for beautiful UI components
-- TanStack for excellent React libraries
-- FastAPI for the high-performance framework
-- The open-source community for amazing tools
